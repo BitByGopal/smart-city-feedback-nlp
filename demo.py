@@ -31,7 +31,7 @@ def header(text):
     width = 60
     print(f"\n{BOLD}{BLUE}{'═'*width}{RESET}")
     print(f"{BOLD}{BLUE}  {text}{RESET}")
-    print(f"{BOLD}{BLUE}{'═'*width}{RESET}")
+    print(f"{BOLD}{BLUE}{'═'*width}{RESET}") 
 
 def step(n, text):
     print(f"\n{BOLD}{CYAN}[STEP {n}]{RESET} {text}")
