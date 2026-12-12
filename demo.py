@@ -36,7 +36,7 @@ def header(text):
 def step(n, text):
     print(f"\n{BOLD}{CYAN}[STEP {n}]{RESET} {text}")
 
-def ok(text):
+def ok(text): 
     print(f"  {GREEN}✓{RESET} {text}")
 
 def info(text):
